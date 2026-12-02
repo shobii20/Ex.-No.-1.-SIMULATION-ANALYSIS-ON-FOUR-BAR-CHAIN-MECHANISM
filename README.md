@@ -25,4 +25,5 @@
 <img width="330" height="380" alt="Screenshot 2026-12-02 152558" src="https://github.com/user-attachments/assets/c9daae6a-ba97-464e-8a0c-7f0f2387eb56" />
 ### Name: Shobashree P B
 ### Register Number: 26018877
-## RESULT:### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
+## RESULT:
+### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
